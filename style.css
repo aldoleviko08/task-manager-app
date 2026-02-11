@@ -1,0 +1,4 @@
+/* Basic styling for task manager */
+body { font-family: Arial, sans-serif; margin: 20px; }
+#task-list li.completed { text-decoration: line-through; color: gray; }
+form, #filters { margin-bottom: 15px; }
