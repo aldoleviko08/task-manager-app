@@ -2,3 +2,6 @@
 body { font-family: Arial, sans-serif; margin: 20px; }
 #task-list li.completed { text-decoration: line-through; color: gray; }
 form, #filters { margin-bottom: 15px; }
+/* Dark mode toggle */
+body.dark-mode { background: #121212; color: #eee; }
+body.dark-mode input, body.dark-mode button { background: #222; color: #eee; }
